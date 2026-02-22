@@ -1,0 +1,7 @@
+.forjustify{
+    text-align: justify;
+}
+.package{
+    display: flex;
+    align-items: flex-end;
+}
